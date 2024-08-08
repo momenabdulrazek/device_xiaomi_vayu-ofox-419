@@ -134,3 +134,7 @@ TW_INCLUDE_PYTHON := true
 # frame rate
 TW_FRAMERATE := 90
 #
+
+# device information for "fastboot update <zip-file>"
+TARGET_BOARD_INFO_FILE := $(DEVICE_PATH)/board-info.txt
+#
