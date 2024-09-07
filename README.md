@@ -21,7 +21,7 @@
 
 ---
 ## Kernel sources
-"https://github.com/crdroidandroid/android_kernel_xiaomi_sm8150.git" (-b 14.0)
+"https://github.com/crdroidandroid/android_kernel_xiaomi_sm8150.git" (-b 14.0-20240531)
 
 ---
 ## Copyright notice
