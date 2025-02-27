@@ -55,4 +55,7 @@ OF_OPTIONS_LIST_NUM := 9
 
 # build all the partition tools
 OF_ENABLE_ALL_PARTITION_TOOLS := 1
+
+# we need lzma because of the sizes of ramdisks produced by 14.1
+OF_USE_LZMA_COMPRESSION := 1
 #
