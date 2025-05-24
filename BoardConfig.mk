@@ -132,7 +132,7 @@ BUILD_BROKEN_MISSING_REQUIRED_MODULES := true
 TW_INCLUDE_PYTHON := true
 
 # frame rate
-TW_FRAMERATE := 90
+TW_FRAMERATE := 120
 #
 
 # device information for "fastboot update <zip-file>"
