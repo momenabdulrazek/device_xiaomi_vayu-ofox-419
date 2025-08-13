@@ -58,4 +58,7 @@ OF_ENABLE_ALL_PARTITION_TOOLS := 1
 
 # we need lzma because of the sizes of ramdisks produced by 14.1
 OF_USE_LZMA_COMPRESSION := 1
+
+# use dmctl in the data formatting process
+OF_USE_DMCTL := 1
 #
