@@ -1,7 +1,7 @@
 #!/system/bin/sh
 #
 #	This file is part of the OrangeFox Recovery Project
-# 	Copyright (C) 2019-2024 The OrangeFox Recovery Project
+# 	Copyright (C) 2019-2026 The OrangeFox Recovery Project
 #
 #	OrangeFox is free software: you can redistribute it and/or modify
 #	it under the terms of the GNU General Public License as published by
@@ -35,6 +35,10 @@ set_read_write_partitions() {
   done
 }
 
+# ---
 set_read_write_partitions;
+
+/sbin/prune_historic_logs.sh "7";
+
 exit 0;
 #
