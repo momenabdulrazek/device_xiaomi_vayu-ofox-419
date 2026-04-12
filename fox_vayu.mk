@@ -1,6 +1,6 @@
 #
 #	This file is part of the OrangeFox Recovery Project
-# 	Copyright (C) 2021-2025 The OrangeFox Recovery Project
+# 	Copyright (C) 2021-2026 The OrangeFox Recovery Project
 #
 #	OrangeFox is free software: you can redistribute it and/or modify
 #	it under the terms of the GNU General Public License as published by
@@ -61,4 +61,9 @@ OF_USE_LZMA_COMPRESSION := 1
 
 # use dmctl in the data formatting process
 OF_USE_DMCTL := 1
+
+# don't keep log history - only use for Stable releases
+ifeq ($(FOX_BUILD_TYPE),Stable)
+   OF_DONT_KEEP_LOG_HISTORY := 1
+endif
 #
