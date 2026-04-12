@@ -1,7 +1,7 @@
 #
 # Copyright 2018 The Android Open Source Project
 #
-#  Copyright (C) 2021-2024 The OrangeFox Recovery Project
+#  Copyright (C) 2021-2026 The OrangeFox Recovery Project
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
 # you may not use this file except in compliance with the License.
@@ -132,7 +132,7 @@ BUILD_BROKEN_MISSING_REQUIRED_MODULES := true
 TW_INCLUDE_PYTHON := true
 
 # frame rate
-TW_FRAMERATE := 90
+TW_FRAMERATE := 120
 #
 
 # device information for "fastboot update <zip-file>"
