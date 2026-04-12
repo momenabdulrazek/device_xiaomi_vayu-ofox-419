@@ -66,4 +66,7 @@ OF_USE_DMCTL := 1
 ifeq ($(FOX_BUILD_TYPE),Stable)
    OF_DONT_KEEP_LOG_HISTORY := 1
 endif
+
+# FRP
+OF_ENABLE_FRP_ADDON := 1
 #
