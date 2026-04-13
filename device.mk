@@ -101,4 +101,7 @@ RECOVERY_LIBRARY_SOURCE_FILES += \
 # OEM otacert
 PRODUCT_EXTRA_RECOVERY_KEYS += \
     vendor/recovery/security/miui
+
+# override whatever is stupidly causing "AB_OTA_UPDATER := true"
+PRODUCT_PROPERTY_OVERRIDES += ro.twrp.support_ab_ota=false
 #
