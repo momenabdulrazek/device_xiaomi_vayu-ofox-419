@@ -142,3 +142,7 @@ TARGET_BOARD_INFO_FILE := $(DEVICE_PATH)/board-info.txt
 # override whatever is stupidly causing "AB_OTA_UPDATER := true"
 AB_OTA_UPDATER := false
 #
+
+# no wlan, please!
+TW_NO_NETWORK := true
+#
